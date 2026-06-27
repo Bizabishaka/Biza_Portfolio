@@ -16,9 +16,7 @@ import {
 } from "react-icons/si";
 
 export const content = {
-  // ======================
-  // HERO TECH (ORBIT)
-  // ======================
+
   heroTech: [
     { name: "React", icon: SiReact, color: "text-cyan-400" },
     { name: "Vue", icon: SiVuedotjs, color: "text-green-400" },
@@ -27,9 +25,7 @@ export const content = {
     { name: "FastAPI", icon: SiFastapi, color: "text-teal-400" },
   ],
 
-  // ======================
-  // SERVICES
-  // ======================
+
   services: [
     {
       icon: Layout,
@@ -69,9 +65,6 @@ export const content = {
     },
   ],
 
-  // ======================
-  // TECH STACK
-  // ======================
   techStack: {
     title: "My Technology",
     subtitle:
@@ -117,13 +110,10 @@ export const content = {
     ],
   },
 
-  // ======================
-  // FOOTER
-  // ======================
   footer: {
     brand:
       "Building modern web and mobile applications with clean design and scalable architecture.",
-    links: ["Services", "Tech Stack", "Contact"],
+    links: ["Services", "TechStack", "Contact"],
     email: "hajizakaria650@gmail.com",
     website: "https://github.com/Bizabishaka",
     copyright: "© 2026 Zakaria Bizabishaka. All rights reserved.",

@@ -10,7 +10,7 @@ export default function TechStack() {
     >
       <div className="max-w-7xl mx-auto px-6">
         
-        {/* Heading */}
+        
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
             {techStack.title}{" "}
@@ -24,7 +24,7 @@ export default function TechStack() {
           </p>
         </div>
 
-        {/* Grid */}
+        
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {techStack.categories.map((cat, i) => {
             const Icon = cat.icon;
@@ -34,7 +34,7 @@ export default function TechStack() {
                 key={i}
                 className="bg-white rounded-xl p-6 shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100 hover:-translate-y-1"
               >
-                {/* Header */}
+                
                 <div className="flex items-center gap-3 mb-4">
                   <div
                     className={`w-12 h-12 rounded-lg bg-linear-to-br ${cat.gradient} flex items-center justify-center`}
@@ -47,7 +47,7 @@ export default function TechStack() {
                   </h3>
                 </div>
 
-                {/* Tags */}
+                
                 <div className="flex flex-wrap gap-2">
                   {cat.items.map((item, index) => (
                     <span

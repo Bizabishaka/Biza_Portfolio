@@ -6,7 +6,7 @@ const ContactSection = () => {
     >
       <div className="container mx-auto px-6">
         
-        {/* Header */}
+      
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
             Get{" "}
@@ -21,7 +21,7 @@ const ContactSection = () => {
 
         <div className="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
           
-          {/* Left Side */}
+          
           <div className="space-y-8">
             
             <div>
@@ -31,7 +31,7 @@ const ContactSection = () => {
 
               <div className="space-y-4">
                 
-                {/* Email */}
+               
                 <div className="flex items-start gap-4 p-4 bg-white rounded-xl shadow-md">
                   <div className="w-12 h-12 rounded-lg bg-linear-to-br from-blue-500 to-purple-500 flex items-center justify-center">
                     <svg
@@ -56,7 +56,7 @@ const ContactSection = () => {
                   </div>
                 </div>
 
-                {/* Phone */}
+                
                 <div className="flex items-start gap-4 p-4 bg-white rounded-xl shadow-md">
                   <div className="w-12 h-12 rounded-lg bg-linear-to-br from-blue-500 to-purple-500 flex items-center justify-center">
                     <svg
@@ -77,7 +77,7 @@ const ContactSection = () => {
                   </div>
                 </div>
 
-                {/* Location */}
+                
                 <div className="flex items-start gap-4 p-4 bg-white rounded-xl shadow-md">
                   <div className="w-12 h-12 rounded-lg bg-linear-to-br from-blue-500 to-purple-500 flex items-center justify-center">
                     <svg
@@ -102,7 +102,7 @@ const ContactSection = () => {
               </div>
             </div>
 
-            {/* CTA */}
+            
             <div className="p-8 bg-linear-to-br from-blue-600 to-purple-600 rounded-2xl text-white">
               <h4 className="text-2xl font-bold mb-3">
                 Start Your Transformation
@@ -129,7 +129,6 @@ const ContactSection = () => {
             </div>
           </div>
 
-          {/* Form */}
           <div className="bg-white rounded-2xl shadow-xl p-8 border border-gray-100">
             <h3 className="text-2xl font-bold mb-6">
               Send us a message

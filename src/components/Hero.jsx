@@ -8,16 +8,16 @@ export default function Hero() {
   return (
     <section className="relative min-h-screen flex items-center bg-linear-to-br from-blue-950 via-purple-900 to-blue-900 overflow-hidden">
       
-      {/* Glow */}
+   
       <div className="absolute top-20 left-10 w-72 h-72 bg-blue-500/20 rounded-full blur-3xl animate-pulse pointer-events-none" />
 
       <div className="w-full max-w-7xl mx-auto px-6 lg:px-12 py-20 lg:py-28">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           
-          {/* LEFT */}
+          
           <div className="text-white">
             
-            {/* Badge */}
+       
             <div className="inline-flex items-center gap-2 px-4 py-2 bg-white/10 backdrop-blur-sm rounded-full border border-white/20">
               <Sparkles className="w-4 h-4 text-yellow-300" />
               <span className="text-sm">
@@ -25,7 +25,6 @@ export default function Hero() {
               </span>
             </div>
 
-            {/* Heading */}
             <h1 className="mt-8 font-bold leading-tight text-5xl md:text-6xl lg:text-7xl">
               <span className="block">Build Modern</span>
               <span className="block mt-2">Web & Mobile</span>
@@ -38,12 +37,12 @@ export default function Hero() {
               </span>
             </h1>
 
-            {/* Description */}
+          
             <p className="mt-6 text-blue-100 max-w-xl text-xl leading-relaxed">
               I design and develop scalable applications using React, Vue, Flutter, and Laravel — combining clean UI with powerful backend systems.
             </p>
 
-            {/* Buttons */}
+            
             <div className="mt-10 flex flex-col sm:flex-row items-start sm:items-center gap-4">
               
               <button className="flex items-center text-white px-8 py-4 bg-linear-to-r from-blue-600 to-purple-600 hover:scale-105 rounded-lg font-semibold transition-all shadow-lg shadow-purple-500/50">
@@ -56,7 +55,7 @@ export default function Hero() {
               </button>
             </div>
 
-            {/* SCROLLING TECH */}
+         
             <div className="mt-6 overflow-hidden w-full max-w-md">
               <div className="flex gap-6 animate-scroll whitespace-nowrap">
                 {heroTech.concat(heroTech).map((tech, i) => {
@@ -78,7 +77,7 @@ export default function Hero() {
 
           </div>
 
-          {/* RIGHT */}
+       
           <div className="flex justify-center lg:justify-end">
             
             <img

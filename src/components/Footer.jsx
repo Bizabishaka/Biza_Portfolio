@@ -23,9 +23,9 @@ const Footer = () => {
   return (
     <footer className="bg-linear-to-br from-gray-900 via-blue-900 to-purple-900 text-white">
       <div className="container mx-auto px-6 py-16">
-        {/* Top Grid */}
+        
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
-          {/* Brand */}
+          
           <div>
             <h3 className="text-2xl font-bold mb-4 bg-linear-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
               Zakaria Bizabishaka Tech
@@ -33,7 +33,7 @@ const Footer = () => {
             <p className="text-blue-200 mb-4 leading-relaxed">{footer.brand}</p>
           </div>
 
-          {/* Quick Links */}
+        
           <div>
             <h4 className="font-bold mb-4">Quick Links</h4>
             <ul className="space-y-2">
@@ -50,7 +50,7 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Services (still static or you can map later) */}
+          
           <div>
             <h4 className="font-bold mb-4">Services</h4>
             <ul className="space-y-2 text-blue-200">
@@ -61,7 +61,7 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Contact */}
+          
           <div>
             <h4 className="font-bold mb-4">Connect With Us</h4>
 
@@ -105,7 +105,7 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* Bottom */}
+        
         <div className="border-t border-white/20 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-blue-200 text-sm">{footer.copyright}</p>
 
