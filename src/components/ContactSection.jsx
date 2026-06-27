@@ -48,7 +48,7 @@ const ContactSection = () => {
                   <div>
                     <div className="font-semibold mb-1">Email</div>
                     <a
-                      href="mailto:info@shamlatech.com"
+                      href="hajizakaria650@gmail.com"
                       className="text-blue-600 hover:underline"
                     >
                       hajizakaria650@gmail.com
@@ -111,7 +111,7 @@ const ContactSection = () => {
                 Join hundreds of enterprises that trust us with their digital engineering needs
               </p>
               <a
-                href="https://shamlatech.com/contact/"
+                href="#"
                 className="inline-flex items-center gap-2 px-6 py-3 bg-white text-blue-600 rounded-lg font-semibold hover:bg-blue-50 transition-all"
               >
                 Contact Us
